@@ -77,10 +77,7 @@ public function verifyPayment(Request $request)
             'status' => 'paid'
         ]);
 
-        Mail::raw('Test Mail Working', function ($message) {
-    $message->to('srbabu.hibroker@gmail.com')
-            ->subject('Test Mail');
-});
+
 
         Mail::to($order->email)->send(new DocumentMail($order));
 

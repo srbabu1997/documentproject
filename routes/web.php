@@ -10,8 +10,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/mail-test', function () {
     try {
+        
         Mail::raw('SMTP Test Mail', function ($message) {
-            $message->to('babusrofficial@gmail.com')
+            $message->to('babusrbabu1997@gmail.com')
                     ->subject('SMTP Test');
         });
 
